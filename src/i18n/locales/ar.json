@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "هل أنت مستعد لجلسة تقرؤ فيها التهجد؟",
+  "settings": "الإعدادات",
+  "last_position": "الموضع الأخير",
+  "loading": "جاري التحميل...",
+  "card_headline": "%{surah} · الآية %{ayah} · الصفحة %{page}",
+  "start_reading": "ابدأ القراءة",
+  "resume_reading": "استئناف القراءة",
+  "tip": "نصيحة: استخدم وضع عدم الإزعاج للقراءة المتصلة.",
+  "home": "الصفحة الرئيسية",
+  "quran_list": "قائمة القرآن"
+}

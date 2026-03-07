@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "Готовы к сосредоточенной сессии Тахаджуд?",
+  "settings": "Настройки",
+  "last_position": "Последняя позиция",
+  "loading": "Загрузка...",
+  "card_headline": "%{surah} · Аят %{ayah} · Страница %{page}",
+  "start_reading": "Начать чтение",
+  "resume_reading": "Продолжить чтение",
+  "tip": "Совет: используйте режим без отвлечений для непрерывного чтения.",
+  "home": "Домой",
+  "quran_list": "Список Корана"
+}

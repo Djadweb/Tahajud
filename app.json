@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Tahajjud App",
+    "slug": "tahajjud-app",
+    "platforms": [
+      "ios",
+      "android",
+      "web"
+    ],
+    "version": "1.0.0",
+    "orientation": "default",
+    "entryPoint": "node_modules/expo/AppEntry",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#000000"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "ios": {
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Microphone access is required for voice commands to control auto-scroll.",
+        "NSSpeechRecognitionUsageDescription": "Speech recognition is required for voice commands to control auto-scroll."
+      }
+    },
+    "android": {
+      "permissions": [
+        "RECORD_AUDIO"
+      ]
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}

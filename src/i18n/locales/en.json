@@ -1,0 +1,13 @@
+{
+  "greeting": "Assalamu alaikum",
+  "subtitle": "Ready for a focused Tahajjud session?",
+  "settings": "Settings",
+  "last_position": "Last position",
+  "loading": "Loading...",
+  "card_headline": "%{surah} · Ayah %{ayah} · Page %{page}",
+  "start_reading": "Start Reading",
+  "resume_reading": "Resume Reading",
+  "tip": "Tip: Use distraction-free mode for continuous reading.",
+  "home": "Home",
+  "quran_list": "Quran List"
+}

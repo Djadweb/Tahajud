@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "Siap untuk sesi Tahajjud yang fokus?",
+  "settings": "Pengaturan",
+  "last_position": "Posisi terakhir",
+  "loading": "Memuat...",
+  "card_headline": "%{surah} · Ayat %{ayah} · Halaman %{page}",
+  "start_reading": "Mulai Membaca",
+  "resume_reading": "Lanjutkan Membaca",
+  "tip": "Tip: Gunakan mode tanpa gangguan untuk membaca berkelanjutan.",
+  "home": "Beranda",
+  "quran_list": "Daftar Al-Qur'an"
+}

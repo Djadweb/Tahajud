@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "آماده یک جلسه تهجد متمرکز هستید؟",
+  "settings": "تنظیمات",
+  "last_position": "آخرین موقعیت",
+  "loading": "در حال بارگذاری...",
+  "card_headline": "%{surah} · آیه %{ayah} · صفحه %{page}",
+  "start_reading": "شروع خواندن",
+  "resume_reading": "ادامه خواندن",
+  "tip": "نکته: برای خواندن پیوسته از حالت بدون حواس‌پرتی استفاده کنید.",
+  "home": "خانه",
+  "quran_list": "فهرست قرآن"
+}

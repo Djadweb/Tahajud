@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "একটি ফোকাসড তাহাজ্জুদ সেশনের জন্য প্রস্তুত?",
+  "settings": "সেটিংস",
+  "last_position": "শেষ অবস্থান",
+  "loading": "লোড হচ্ছে...",
+  "card_headline": "%{surah} · আয়াত %{ayah} · পৃষ্ঠা %{page}",
+  "start_reading": "পড়া শুরু করুন",
+  "resume_reading": "পড়া পুনরায় শুরু করুন",
+  "tip": "পরামর্শ: ধারাবাহিক পড়ার জন্য ডিস্ট্রাকশন-ফ্রি মোড ব্যবহার করুন।",
+  "home": "হোম",
+  "quran_list": "কুরআন তালিকা"
+}

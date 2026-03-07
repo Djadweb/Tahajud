@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "کیا آپ ایک مرکوز تہجد سیشن کے لیے تیار ہیں؟",
+  "settings": "ترتیبات",
+  "last_position": "آخری مقام",
+  "loading": "لوڈ ہو رہا ہے...",
+  "card_headline": "%{surah} · آیت %{ayah} · صفحہ %{page}",
+  "start_reading": "مطالعہ شروع کریں",
+  "resume_reading": "مطالعہ جاری رکھیں",
+  "tip": "مشورہ: مسلسل مطالعہ کے لیے ڈسٹرکشن فری موڈ کا استعمال کریں۔",
+  "home": "ہوم",
+  "quran_list": "قرآن کی فہرست"
+}

@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "Pronto para uma sessão de Tahajjud focada?",
+  "settings": "Configurações",
+  "last_position": "Última posição",
+  "loading": "Carregando...",
+  "card_headline": "%{surah} · Aya %{ayah} · Página %{page}",
+  "start_reading": "Começar a ler",
+  "resume_reading": "Retomar leitura",
+  "tip": "Dica: use o modo sem distrações para leitura contínua.",
+  "home": "Início",
+  "quran_list": "Lista do Alcorão"
+}

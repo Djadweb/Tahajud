@@ -1,0 +1,14 @@
+{
+  "__needs_review": true,
+  "greeting": "Assalamu alaikum",
+  "subtitle": "Odaklanmış bir Tahajjud oturumuna hazır mı?",
+  "settings": "Ayarlar",
+  "last_position": "Son konum",
+  "loading": "Yükleniyor...",
+  "card_headline": "%{surah} · Ayet %{ayah} · Sayfa %{page}",
+  "start_reading": "Okumaya Başla",
+  "resume_reading": "Okumaya Devam Et",
+  "tip": "İpucu: Kesintisiz okuma için dikkat dağıtmayı kapatın.",
+  "home": "Ana Sayfa",
+  "quran_list": "Kur'an Listesi"
+}

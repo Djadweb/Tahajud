@@ -1,0 +1,36 @@
+{
+  "name": "tahajjud-app",
+  "version": "0.1.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@expo-google-fonts/amiri": "^0.4.1",
+    "expo": "latest",
+    "expo-blur": "latest",
+    "expo-file-system": "latest",
+    "expo-font": "~55.0.4",
+    "expo-keep-awake": "latest",
+    "expo-localization": "^14.0.0",
+    "expo-screen-orientation": "latest",
+    "expo-sqlite": "latest",
+    "i18n-js": "^4.2.0",
+    "react": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-svg": "latest",
+    "expo-speech-recognition": "^1.0.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.0.0",
+    "@types/jest": "29.5.14",
+    "@types/react": "latest",
+    "@types/react-native": "latest",
+    "typescript": "latest"
+  }
+}

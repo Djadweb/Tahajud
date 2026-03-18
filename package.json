@@ -14,23 +14,23 @@
     "@expo-google-fonts/amiri": "^0.4.1",
     "expo": "latest",
     "expo-blur": "latest",
+    "expo-dev-client": "~55.0.11",
     "expo-file-system": "latest",
     "expo-font": "~55.0.4",
     "expo-keep-awake": "latest",
-    "expo-localization": "^14.0.0",
+    "expo-localization": "~55.0.8",
     "expo-screen-orientation": "latest",
+    "expo-speech-recognition": "^1.0.0",
     "expo-sqlite": "latest",
     "i18n-js": "^4.2.0",
     "react": "19.2.0",
     "react-native": "0.83.2",
-    "react-native-svg": "latest",
-    "expo-speech-recognition": "^1.0.0"
+    "react-native-svg": "latest"
   },
   "devDependencies": {
     "@babel/core": "^7.0.0",
     "@types/jest": "29.5.14",
     "@types/react": "latest",
-    "@types/react-native": "latest",
     "typescript": "latest"
   }
 }

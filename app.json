@@ -7,24 +7,19 @@
       "android",
       "web"
     ],
-    "version": "1.0.0",
-    "orientation": "default",
-    "entryPoint": "node_modules/expo/AppEntry",
-    "splash": {
-      "image": "./assets/splash.png",
-      "resizeMode": "contain",
-      "backgroundColor": "#000000"
-    },
     "updates": {
       "fallbackToCacheTimeout": 0
     },
     "ios": {
+      "bundleIdentifier": "com.originalgoods.tahajjud",
       "infoPlist": {
         "NSMicrophoneUsageDescription": "Microphone access is required for voice commands to control auto-scroll.",
-        "NSSpeechRecognitionUsageDescription": "Speech recognition is required for voice commands to control auto-scroll."
+        "NSSpeechRecognitionUsageDescription": "Speech recognition is required for voice commands to control auto-scroll.",
+        "ITSAppUsesNonExemptEncryption": false
       }
     },
     "android": {
+      "package": "com.originalgoods.tahajjud",
       "permissions": [
         "RECORD_AUDIO"
       ]
@@ -33,7 +28,13 @@
       "**/*"
     ],
     "plugins": [
-      "expo-font"
-    ]
+      "expo-font",
+      "expo-localization"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "0e5b2a91-5ffe-4776-aec1-e6f975e9d9c7"
+      }
+    }
   }
 }

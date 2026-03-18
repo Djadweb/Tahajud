@@ -10,3 +10,7 @@ web-build/
 ios/Pods/
 .vscode/
 *.env
+
+# Ignore native project folders when using Prebuild/CNG
+/ios
+/android
